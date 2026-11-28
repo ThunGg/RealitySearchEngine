@@ -1,0 +1,5 @@
+{"phrase": "no", "min_count": 0, "max_count": 0, "normalized_label": "none", "confidence": "high", "representative_count": 0, "range_type": "none"}
+{"phrase": "one", "min_count": 1, "max_count": 1, "normalized_label": "one", "confidence": "high", "representative_count": 1, "range_type": "one"}
+{"phrase": "few", "min_count": 1, "max_count": 5, "normalized_label": "few", "confidence": "high", "representative_count": 1, "range_type": "few"}
+{"phrase": "some", "min_count": 3, "max_count": 8, "normalized_label": "some", "confidence": "high", "representative_count": 3, "range_type": "some"}
+{"phrase": "many", "min_count": 10, "max_count": null, "normalized_label": "many", "confidence": "high", "representative_count": 10, "range_type": "many"}

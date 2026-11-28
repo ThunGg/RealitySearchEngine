@@ -1,0 +1,1813 @@
+[
+  {
+    "query": "two cars",
+    "objects": {
+      "car": 2
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "two cars",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "two",
+            "object_phrase": "cars",
+            "minimum": 2.0,
+            "maximum": 2.0,
+            "representative": 2.0,
+            "confidence": "high",
+            "range_type": "exact",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "two",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 1.0,
+      "arithmetic_similarity_debug": 1.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 1.0,
+      "penalty_adjusted_similarity": 1.0,
+      "signed_similarity_score": 1.0,
+      "score_A": 0.5,
+      "final_score": 1.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "two",
+          "mapped_quantity_phrase": "two",
+          "quantity_mapping_method": "exact",
+          "quantity_mapping_score": 1.0,
+          "object_text": "cars",
+          "mapped_label": "car",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact",
+          "matched_natural_alias": null,
+          "matched_head_noun": "car",
+          "comparison_group": "car",
+          "expected_range_in_group_units": [
+            2.0,
+            2.0
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 2.0,
+          "quantity_similarity": 1.0,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "car",
+              "count": 2.0,
+              "method": "concept:cars",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": 2.0
+            }
+          ],
+          "signed_quantity_score": 1.0
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "two cars",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "cars",
+          "mapped_object": "car",
+          "object_mapping_method": "exact",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            2.0,
+            2.0
+          ],
+          "observed_value": 2.0,
+          "evaluable": true,
+          "satisfaction_percent": 100.0,
+          "status": "satisfied",
+          "evidence_objects": [
+            {
+              "label": "car",
+              "count": 2.0,
+              "mapping_method": "concept:cars",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 100.0
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "no cars",
+    "objects": {
+      "car": 0
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "no cars",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "no",
+            "object_phrase": "cars",
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "representative": 0.0,
+            "confidence": "high",
+            "range_type": "none",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "no",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 1.0,
+      "arithmetic_similarity_debug": 1.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 1.0,
+      "penalty_adjusted_similarity": 1.0,
+      "signed_similarity_score": 1.0,
+      "score_A": 0.5,
+      "final_score": 1.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "no",
+          "mapped_quantity_phrase": "no",
+          "quantity_mapping_method": "exact",
+          "quantity_mapping_score": 1.0,
+          "object_text": "cars",
+          "mapped_label": "car",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact",
+          "matched_natural_alias": null,
+          "matched_head_noun": "car",
+          "comparison_group": "car",
+          "expected_range_in_group_units": [
+            0.0,
+            0.0
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 0,
+          "quantity_similarity": 1.0,
+          "missing_required_object": false,
+          "expanded_detected_objects": [],
+          "signed_quantity_score": 1.0
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "no cars",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "cars",
+          "mapped_object": "car",
+          "object_mapping_method": "exact",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            0.0,
+            0.0
+          ],
+          "observed_value": 0,
+          "evaluable": true,
+          "satisfaction_percent": 100.0,
+          "status": "satisfied",
+          "evidence_objects": []
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 100.0
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "no cars",
+    "objects": {
+      "car": 6
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "no cars",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "no",
+            "object_phrase": "cars",
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "representative": 0.0,
+            "confidence": "high",
+            "range_type": "none",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "no",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 0.002479,
+      "arithmetic_similarity_debug": 0.002479,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 0.002479,
+      "penalty_adjusted_similarity": 0.002479,
+      "signed_similarity_score": -0.995042,
+      "score_A": -0.497521,
+      "final_score": 0.002479,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "no",
+          "mapped_quantity_phrase": "no",
+          "quantity_mapping_method": "exact",
+          "quantity_mapping_score": 1.0,
+          "object_text": "cars",
+          "mapped_label": "car",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact",
+          "matched_natural_alias": null,
+          "matched_head_noun": "car",
+          "comparison_group": "car",
+          "expected_range_in_group_units": [
+            0.0,
+            0.0
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 6.0,
+          "quantity_similarity": 0.002479,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "car",
+              "count": 6.0,
+              "method": "concept:cars",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": 6.0
+            }
+          ],
+          "signed_quantity_score": -0.995042
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "no cars",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "cars",
+          "mapped_object": "car",
+          "object_mapping_method": "exact",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            0.0,
+            0.0
+          ],
+          "observed_value": 6.0,
+          "evaluable": true,
+          "satisfaction_percent": 0.25,
+          "status": "partially_satisfied",
+          "evidence_objects": [
+            {
+              "label": "car",
+              "count": 6.0,
+              "mapping_method": "concept:cars",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 0.25
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "three people and one bus",
+    "objects": {
+      "person": 3,
+      "bus": 1
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "three people and one bus",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "three",
+            "object_phrase": "people",
+            "minimum": 3.0,
+            "maximum": 3.0,
+            "representative": 3.0,
+            "confidence": "high",
+            "range_type": "exact",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "three",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          },
+          {
+            "surface_quantity": "one",
+            "object_phrase": "bus",
+            "minimum": 1.0,
+            "maximum": 1.0,
+            "representative": 1.0,
+            "confidence": "high",
+            "range_type": "one",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "one",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 1.0,
+      "arithmetic_similarity_debug": 1.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 1.0,
+      "penalty_adjusted_similarity": 1.0,
+      "signed_similarity_score": 1.0,
+      "score_A": 0.5,
+      "final_score": 1.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "three",
+          "mapped_quantity_phrase": "three",
+          "quantity_mapping_method": "exact",
+          "quantity_mapping_score": 1.0,
+          "object_text": "people",
+          "mapped_label": "person",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact",
+          "matched_natural_alias": null,
+          "matched_head_noun": "person",
+          "comparison_group": "person",
+          "expected_range_in_group_units": [
+            3.0,
+            3.0
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 3.0,
+          "quantity_similarity": 1.0,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "person",
+              "count": 3.0,
+              "method": "concept:people",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": 3.0
+            }
+          ],
+          "signed_quantity_score": 1.0
+        },
+        {
+          "quantity_text": "one",
+          "mapped_quantity_phrase": "one",
+          "quantity_mapping_method": "exact",
+          "quantity_mapping_score": 1.0,
+          "object_text": "bus",
+          "mapped_label": "bus",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact",
+          "matched_natural_alias": null,
+          "matched_head_noun": "bus",
+          "comparison_group": "bus",
+          "expected_range_in_group_units": [
+            1.0,
+            1.0
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 1.0,
+          "quantity_similarity": 1.0,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "bus",
+              "count": 1.0,
+              "method": "exact",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": 1.0
+            }
+          ],
+          "signed_quantity_score": 1.0
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "three people",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "people",
+          "mapped_object": "person",
+          "object_mapping_method": "exact",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            3.0,
+            3.0
+          ],
+          "observed_value": 3.0,
+          "evaluable": true,
+          "satisfaction_percent": 100.0,
+          "status": "satisfied",
+          "evidence_objects": [
+            {
+              "label": "person",
+              "count": 3.0,
+              "mapping_method": "concept:people",
+              "mapping_score": 1.0
+            }
+          ]
+        },
+        {
+          "text": "one bus",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "bus",
+          "mapped_object": "bus",
+          "object_mapping_method": "exact",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            1.0,
+            1.0
+          ],
+          "observed_value": 1.0,
+          "evaluable": true,
+          "satisfaction_percent": 100.0,
+          "status": "satisfied",
+          "evidence_objects": [
+            {
+              "label": "bus",
+              "count": 1.0,
+              "mapping_method": "exact",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 2,
+        "evaluated_elements": 2,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 100.0
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "few people",
+    "objects": {
+      "person": 20
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "few people",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "few",
+            "object_phrase": "people",
+            "minimum": 1.0,
+            "maximum": 5.0,
+            "representative": 1.0,
+            "confidence": "high",
+            "range_type": "few",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "few",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 0.208167,
+      "arithmetic_similarity_debug": 0.208167,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 0.208167,
+      "penalty_adjusted_similarity": 0.208167,
+      "signed_similarity_score": -0.583666,
+      "score_A": -0.291833,
+      "final_score": 0.208167,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "few",
+          "mapped_quantity_phrase": "few",
+          "quantity_mapping_method": "exact",
+          "quantity_mapping_score": 1.0,
+          "object_text": "people",
+          "mapped_label": "person",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact",
+          "matched_natural_alias": null,
+          "matched_head_noun": "person",
+          "comparison_group": "person",
+          "expected_range_in_group_units": [
+            1.0,
+            5.0
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 20.0,
+          "quantity_similarity": 0.208167,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "person",
+              "count": 20.0,
+              "method": "concept:people",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": 20.0
+            }
+          ],
+          "signed_quantity_score": -0.583666
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "few people",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "people",
+          "mapped_object": "person",
+          "object_mapping_method": "exact",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            1.0,
+            5.0
+          ],
+          "observed_value": 20.0,
+          "evaluable": true,
+          "satisfaction_percent": 20.82,
+          "status": "partially_satisfied",
+          "evidence_objects": [
+            {
+              "label": "person",
+              "count": 20.0,
+              "mapping_method": "concept:people",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 20.82
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "two red cars",
+    "objects": {
+      "car": 2
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "two red cars",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "two",
+            "object_phrase": "red cars",
+            "minimum": 2.0,
+            "maximum": 2.0,
+            "representative": 2.0,
+            "confidence": "high",
+            "range_type": "exact",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "two",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 1.0,
+      "arithmetic_similarity_debug": 1.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 1.0,
+      "penalty_adjusted_similarity": 1.0,
+      "signed_similarity_score": 1.0,
+      "score_A": 0.5,
+      "final_score": 1.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "two",
+          "mapped_quantity_phrase": "two",
+          "quantity_mapping_method": "exact",
+          "quantity_mapping_score": 1.0,
+          "object_text": "red cars",
+          "mapped_label": "car",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "head_noun",
+          "matched_natural_alias": null,
+          "matched_head_noun": "car",
+          "comparison_group": "car",
+          "expected_range_in_group_units": [
+            2.0,
+            2.0
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 2.0,
+          "quantity_similarity": 1.0,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "car",
+              "count": 2.0,
+              "method": "concept:cars",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": 2.0
+            }
+          ],
+          "signed_quantity_score": 1.0
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "two red cars",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "red cars",
+          "mapped_object": "car",
+          "object_mapping_method": "head_noun",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            2.0,
+            2.0
+          ],
+          "observed_value": 2.0,
+          "evaluable": true,
+          "satisfaction_percent": 100.0,
+          "status": "satisfied",
+          "evidence_objects": [
+            {
+              "label": "car",
+              "count": 2.0,
+              "mapping_method": "concept:cars",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 100.0
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "no rain",
+    "objects": {
+      "rain": "$Any$No"
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "no rain",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "no",
+            "object_phrase": "rain",
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "representative": 0.0,
+            "confidence": "high",
+            "range_type": "none",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "no",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 1.0,
+      "arithmetic_similarity_debug": 1.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 1.0,
+      "penalty_adjusted_similarity": 1.0,
+      "signed_similarity_score": 1.0,
+      "score_A": 0.5,
+      "final_score": 1.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "no",
+          "mapped_quantity_phrase": "no",
+          "quantity_mapping_method": "any_value_polarity",
+          "quantity_mapping_score": 1.0,
+          "object_text": "rain",
+          "mapped_label": "rain",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact_any_object",
+          "matched_natural_alias": null,
+          "matched_head_noun": "rain",
+          "comparison_group": "any_value",
+          "expected_range_in_group_units": [
+            "$Any$No",
+            "$Any$No"
+          ],
+          "observed_group_value": "$Any$No",
+          "quantity_similarity": 1.0,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "rain",
+              "count": "$Any$No",
+              "method": "exact_any_object",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": "$Any$No"
+            }
+          ],
+          "any_value_match": true,
+          "query_negative": true,
+          "detected_negative": true,
+          "detected_state": "No",
+          "polarity_match": true,
+          "signed_quantity_score": 1.0
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "no rain",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "rain",
+          "mapped_object": "rain",
+          "object_mapping_method": "exact_any_object",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            "$Any$No",
+            "$Any$No"
+          ],
+          "observed_value": "$Any$No",
+          "evaluable": true,
+          "satisfaction_percent": 100.0,
+          "status": "satisfied",
+          "evidence_objects": [
+            {
+              "label": "rain",
+              "count": "$Any$No",
+              "mapping_method": "exact_any_object",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 100.0
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [
+        {
+          "raw_label": "rain",
+          "base_phrase": "rain",
+          "alternatives": [
+            "rain"
+          ],
+          "negative": true,
+          "state": "No",
+          "detected_value": "$Any$No",
+          "polarity_source": "value",
+          "key_polarity_conflict": false
+        }
+      ],
+      "matched_any_value_objects": [
+        "rain"
+      ],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "heavy rain",
+    "objects": {
+      "rain": "$Any$Yes"
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "heavy rain",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": []
+      },
+      "similarity_score": 1.0,
+      "arithmetic_similarity_debug": 1.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 1.0,
+      "penalty_adjusted_similarity": 1.0,
+      "signed_similarity_score": 1.0,
+      "score_A": 0.5,
+      "final_score": 1.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "display_text": "heavy rain",
+          "element_type": "any_object_condition",
+          "quantity_text": "$Any$",
+          "mapped_quantity_phrase": "$Any$",
+          "quantity_mapping_method": "any_value_polarity",
+          "quantity_mapping_score": 1.0,
+          "object_text": "rain",
+          "mapped_label": "rain",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact_any_object",
+          "matched_natural_alias": null,
+          "matched_head_noun": "rain",
+          "comparison_group": "any_value",
+          "expected_range_in_group_units": [
+            "$Any$Yes",
+            "$Any$Yes"
+          ],
+          "observed_group_value": "$Any$Yes",
+          "quantity_similarity": 1.0,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "rain",
+              "count": "$Any$Yes",
+              "method": "exact_any_object",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": "$Any$Yes"
+            }
+          ],
+          "any_value_match": true,
+          "query_negative": false,
+          "detected_negative": false,
+          "detected_state": "Yes",
+          "polarity_match": true,
+          "signed_quantity_score": 1.0
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "heavy rain",
+          "element_type": "any_object_condition",
+          "object_phrase": "rain",
+          "mapped_object": "rain",
+          "object_mapping_method": "exact_any_object",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            "$Any$Yes",
+            "$Any$Yes"
+          ],
+          "observed_value": "$Any$Yes",
+          "evaluable": true,
+          "satisfaction_percent": 100.0,
+          "status": "satisfied",
+          "evidence_objects": [
+            {
+              "label": "rain",
+              "count": "$Any$Yes",
+              "mapping_method": "exact_any_object",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 100.0
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [
+        {
+          "raw_label": "rain",
+          "base_phrase": "rain",
+          "alternatives": [
+            "rain"
+          ],
+          "negative": false,
+          "state": "Yes",
+          "detected_value": "$Any$Yes",
+          "polarity_source": "value",
+          "key_polarity_conflict": false
+        }
+      ],
+      "matched_any_value_objects": [
+        "rain"
+      ],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "no rain",
+    "objects": {
+      "rain": "$Any$Yes"
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "no rain",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "no",
+            "object_phrase": "rain",
+            "minimum": 0.0,
+            "maximum": 0.0,
+            "representative": 0.0,
+            "confidence": "high",
+            "range_type": "none",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "no",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 0.0,
+      "arithmetic_similarity_debug": 0.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 0.0,
+      "penalty_adjusted_similarity": 0.0,
+      "signed_similarity_score": -1.0,
+      "score_A": -0.5,
+      "final_score": 0.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "no",
+          "mapped_quantity_phrase": "no",
+          "quantity_mapping_method": "any_value_polarity",
+          "quantity_mapping_score": 1.0,
+          "object_text": "rain",
+          "mapped_label": "rain",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact_any_object",
+          "matched_natural_alias": null,
+          "matched_head_noun": "rain",
+          "comparison_group": "any_value",
+          "expected_range_in_group_units": [
+            "$Any$No",
+            "$Any$No"
+          ],
+          "observed_group_value": "$Any$Yes",
+          "quantity_similarity": 0.0,
+          "missing_required_object": true,
+          "expanded_detected_objects": [
+            {
+              "label": "rain",
+              "count": "$Any$Yes",
+              "method": "exact_any_object",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": "$Any$Yes"
+            }
+          ],
+          "any_value_match": true,
+          "query_negative": true,
+          "detected_negative": false,
+          "detected_state": "Yes",
+          "polarity_match": false,
+          "signed_quantity_score": -1.0
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "no rain",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "rain",
+          "mapped_object": "rain",
+          "object_mapping_method": "exact_any_object",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            "$Any$No",
+            "$Any$No"
+          ],
+          "observed_value": "$Any$Yes",
+          "evaluable": true,
+          "satisfaction_percent": 0.0,
+          "status": "unsatisfied",
+          "evidence_objects": [
+            {
+              "label": "rain",
+              "count": "$Any$Yes",
+              "mapping_method": "exact_any_object",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 0.0
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [
+        {
+          "raw_label": "rain",
+          "base_phrase": "rain",
+          "alternatives": [
+            "rain"
+          ],
+          "negative": false,
+          "state": "Yes",
+          "detected_value": "$Any$Yes",
+          "polarity_source": "value",
+          "key_polarity_conflict": false
+        }
+      ],
+      "matched_any_value_objects": [
+        "rain"
+      ],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "at least two people",
+    "objects": {
+      "person": 5
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "at least two people",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "at least two",
+            "object_phrase": "people",
+            "minimum": 2.0,
+            "maximum": null,
+            "representative": 2.0,
+            "confidence": "high",
+            "range_type": "lower_bounded",
+            "quantity_mapping_method": "comparative",
+            "mapped_quantity_phrase": "at least two",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 1.0,
+      "arithmetic_similarity_debug": 1.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 1.0,
+      "penalty_adjusted_similarity": 1.0,
+      "signed_similarity_score": 1.0,
+      "score_A": 0.5,
+      "final_score": 1.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "at least two",
+          "mapped_quantity_phrase": "at least two",
+          "quantity_mapping_method": "comparative",
+          "quantity_mapping_score": 1.0,
+          "object_text": "people",
+          "mapped_label": "person",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact",
+          "matched_natural_alias": null,
+          "matched_head_noun": "person",
+          "comparison_group": "person",
+          "expected_range_in_group_units": [
+            2.0,
+            null
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 5.0,
+          "quantity_similarity": 1.0,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "person",
+              "count": 5.0,
+              "method": "concept:people",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": 5.0
+            }
+          ],
+          "signed_quantity_score": 1.0
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "at least two people",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "people",
+          "mapped_object": "person",
+          "object_mapping_method": "exact",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            2.0,
+            null
+          ],
+          "observed_value": 5.0,
+          "evaluable": true,
+          "satisfaction_percent": 100.0,
+          "status": "satisfied",
+          "evidence_objects": [
+            {
+              "label": "person",
+              "count": 5.0,
+              "mapping_method": "concept:people",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 100.0
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "no more than four cars",
+    "objects": {
+      "car": 5
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "no more than four cars",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "no more than four",
+            "object_phrase": "cars",
+            "minimum": 0.0,
+            "maximum": 4.0,
+            "representative": 4.0,
+            "confidence": "high",
+            "range_type": "upper_bounded",
+            "quantity_mapping_method": "comparative",
+            "mapped_quantity_phrase": "no more than four",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 0.967305,
+      "arithmetic_similarity_debug": 0.967305,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 0.967305,
+      "penalty_adjusted_similarity": 0.967305,
+      "signed_similarity_score": 0.934611,
+      "score_A": 0.467305,
+      "final_score": 0.967305,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "no more than four",
+          "mapped_quantity_phrase": "no more than four",
+          "quantity_mapping_method": "comparative",
+          "quantity_mapping_score": 1.0,
+          "object_text": "cars",
+          "mapped_label": "car",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact",
+          "matched_natural_alias": null,
+          "matched_head_noun": "car",
+          "comparison_group": "car",
+          "expected_range_in_group_units": [
+            0.0,
+            4.0
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 5.0,
+          "quantity_similarity": 0.967305,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "car",
+              "count": 5.0,
+              "method": "concept:cars",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": 5.0
+            }
+          ],
+          "signed_quantity_score": 0.93461
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "no more than four cars",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "cars",
+          "mapped_object": "car",
+          "object_mapping_method": "exact",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            0.0,
+            4.0
+          ],
+          "observed_value": 5.0,
+          "evaluable": true,
+          "satisfaction_percent": 96.73,
+          "status": "partially_satisfied",
+          "evidence_objects": [
+            {
+              "label": "car",
+              "count": 5.0,
+              "mapping_method": "concept:cars",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 96.73
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "without bicycles",
+    "objects": {
+      "bicycle": 0
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "without bicycles",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": []
+      },
+      "similarity_score": 0.0,
+      "arithmetic_similarity_debug": 0.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 0.0,
+      "penalty_adjusted_similarity": 0.0,
+      "signed_similarity_score": 0.0,
+      "score_A": 0.0,
+      "final_score": 0.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [],
+      "query_elements": [
+        {
+          "text": "without bicycles",
+          "element_type": "scene_factor",
+          "mapped_concept": null,
+          "mapping_method": "not_evaluable",
+          "mapping_score": 0.0,
+          "evaluable": false,
+          "satisfaction_percent": null,
+          "status": "not_evaluable_from_object_counts",
+          "evidence_objects": []
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 0,
+        "unevaluable_elements": 1,
+        "mean_satisfaction_percent": null
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": [],
+      "warning": "No quantity-object or $Any$ semantic constraint was found; only extra-object penalty was evaluated."
+    }
+  },
+  {
+    "query": "two cars",
+    "objects": {
+      "car": 2.5
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "two cars",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": [
+          {
+            "surface_quantity": "two",
+            "object_phrase": "cars",
+            "minimum": 2.0,
+            "maximum": 2.0,
+            "representative": 2.0,
+            "confidence": "high",
+            "range_type": "exact",
+            "quantity_mapping_method": "exact",
+            "mapped_quantity_phrase": "two",
+            "quantity_mapping_score": 1.0,
+            "negated_quantity": false
+          }
+        ]
+      },
+      "similarity_score": 0.976518,
+      "arithmetic_similarity_debug": 0.976518,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 0.976518,
+      "penalty_adjusted_similarity": 0.976518,
+      "signed_similarity_score": 0.953035,
+      "score_A": 0.476518,
+      "final_score": 0.976518,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [
+        {
+          "quantity_text": "two",
+          "mapped_quantity_phrase": "two",
+          "quantity_mapping_method": "exact",
+          "quantity_mapping_score": 1.0,
+          "object_text": "cars",
+          "mapped_label": "car",
+          "object_mapping_score": 1.0,
+          "object_mapping_method": "exact",
+          "matched_natural_alias": null,
+          "matched_head_noun": "car",
+          "comparison_group": "car",
+          "expected_range_in_group_units": [
+            2.0,
+            2.0
+          ],
+          "negated_quantity": false,
+          "observed_group_value": 2.5,
+          "quantity_similarity": 0.976518,
+          "missing_required_object": false,
+          "expanded_detected_objects": [
+            {
+              "label": "car",
+              "count": 2.5,
+              "method": "concept:cars",
+              "mapping_score": 1.0,
+              "contribution_in_query_units": 2.5
+            }
+          ],
+          "signed_quantity_score": 0.953036
+        }
+      ],
+      "query_elements": [
+        {
+          "text": "two cars",
+          "element_type": "quantity_object_constraint",
+          "object_phrase": "cars",
+          "mapped_object": "car",
+          "object_mapping_method": "exact",
+          "object_mapping_score": 1.0,
+          "expected_range": [
+            2.0,
+            2.0
+          ],
+          "observed_value": 2.5,
+          "evaluable": true,
+          "satisfaction_percent": 97.65,
+          "status": "partially_satisfied",
+          "evidence_objects": [
+            {
+              "label": "car",
+              "count": 2.5,
+              "mapping_method": "concept:cars",
+              "mapping_score": 1.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 97.65
+      },
+      "extra_detected_objects": [],
+      "extra_detector_penalty_mass": 0.0,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": []
+    }
+  },
+  {
+    "query": "a quiet park",
+    "objects": {
+      "person": 2,
+      "tree": 10,
+      "car": 0
+    },
+    "expected": {
+      "DNew": {
+        "version": 2,
+        "query": "a quiet park",
+        "preprocessing_parameters": {
+          "object_match_threshold": 0.62,
+          "quantity_modifier_match_threshold": 0.84
+        },
+        "constraints": []
+      },
+      "similarity_score": 0.0,
+      "arithmetic_similarity_debug": 0.0,
+      "constraint_aggregation": "weighted_geometric_mean",
+      "penalty_score": 0.0,
+      "unsigned_combined_score": 0.0,
+      "penalty_adjusted_similarity": 0.0,
+      "signed_similarity_score": 0.0,
+      "score_A": 0.0,
+      "final_score": 0.0,
+      "score_range": [
+        0.0,
+        1.0
+      ],
+      "score_A_range": [
+        -0.5,
+        0.5
+      ],
+      "quantity_score_strength": 0.5,
+      "quantity_log_tolerance": 1.0,
+      "details": [],
+      "query_elements": [
+        {
+          "text": "quiet park",
+          "element_type": "scene_factor",
+          "mapped_concept": "quiet_scene",
+          "negated": false,
+          "mapping_method": "scene_rule",
+          "mapping_score": 1.0,
+          "evaluable": true,
+          "observed_value": 2.0,
+          "satisfaction_percent": 100.0,
+          "status": "satisfied",
+          "evidence_objects": [
+            {
+              "label": "person",
+              "count": 2.0
+            }
+          ]
+        }
+      ],
+      "query_elements_summary": {
+        "total_elements": 1,
+        "evaluated_elements": 1,
+        "unevaluable_elements": 0,
+        "mean_satisfaction_percent": 100.0
+      },
+      "extra_detected_objects": [
+        {
+          "label": "person",
+          "count": 2.0,
+          "comparison_group": "person",
+          "penalty_mass": 0.664792
+        },
+        {
+          "label": "tree",
+          "count": 10.0,
+          "comparison_group": "tree",
+          "penalty_mass": 0.859684
+        }
+      ],
+      "extra_detector_penalty_mass": 1.524476,
+      "penalize_unmentioned_objects": false,
+      "ignored_detector_keys": [],
+      "any_value_objects": [],
+      "matched_any_value_objects": [],
+      "mapping_backend": "lexical",
+      "semantic_backend_error": null,
+      "scene_inference": null,
+      "scene_grounding": null,
+      "scene_selector_cache_hit": false,
+      "scene_selection_used_for_scoring": false,
+      "scene_fallback_error": null,
+      "qwen_inferred_objects": [],
+      "warning": "No quantity-object or $Any$ semantic constraint was found; only extra-object penalty was evaluated."
+    }
+  }
+]

@@ -1,0 +1,294 @@
+{"phrase":"no","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"none","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"zero","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"nil","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"naught","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"nothing","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"not any","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"not one","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"not a single","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"zero instances of","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"no instances of","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"no evidence of","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"pragmatic","confidence":"medium"}
+{"phrase":"no sign of","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"pragmatic","confidence":"medium"}
+{"phrase":"an absence of","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"absent","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"entirely absent","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"completely absent","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"nonexistent","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"exact","confidence":"high"}
+{"phrase":"nowhere to be seen","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"observational","confidence":"medium"}
+{"phrase":"none observed","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"observational","confidence":"high"}
+{"phrase":"none detected","normalized_label":"none","min_count":0,"max_count":0,"representative_count":0,"range_type":"observational","confidence":"high"}
+{"phrase":"not visible","normalized_label":"none_visible","min_count":0,"max_count":0,"representative_count":0,"range_type":"observational","confidence":"low","note":"Means zero visible, not necessarily zero present."}
+{"phrase":"almost no","normalized_label":"almost_none","min_count":0,"max_count":1,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"almost none","normalized_label":"almost_none","min_count":0,"max_count":1,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"nearly no","normalized_label":"almost_none","min_count":0,"max_count":1,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"nearly none","normalized_label":"almost_none","min_count":0,"max_count":1,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"virtually no","normalized_label":"almost_none","min_count":0,"max_count":1,"representative_count":0,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"practically no","normalized_label":"almost_none","min_count":0,"max_count":1,"representative_count":0,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"next to no","normalized_label":"almost_none","min_count":0,"max_count":1,"representative_count":0,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"hardly any","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"scarcely any","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"barely any","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"very nearly none","normalized_label":"almost_none","min_count":0,"max_count":1,"representative_count":0,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"few if any","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"little to no","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"minimal","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"negligible","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"vanishingly few","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"an insignificant number of","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a negligible number of","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"only traces of","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"extremely sparse","normalized_label":"almost_none","min_count":0,"max_count":2,"representative_count":1,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"one","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"exactly one","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"a","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"just one","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"only one","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"a single","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"a single instance of","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"one individual","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"one item","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"a solitary","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"a lone","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"the sole","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"one lone","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"one isolated","normalized_label":"one","min_count":1,"max_count":1,"representative_count":1,"range_type":"exact","confidence":"high"}
+{"phrase":"two","normalized_label":"two","min_count":2,"max_count":2,"representative_count":2,"range_type":"exact","confidence":"high"}
+{"phrase":"exactly two","normalized_label":"two","min_count":2,"max_count":2,"representative_count":2,"range_type":"exact","confidence":"high"}
+{"phrase":"a pair","normalized_label":"two","min_count":2,"max_count":2,"representative_count":2,"range_type":"exact","confidence":"high"}
+{"phrase":"one pair","normalized_label":"two","min_count":2,"max_count":2,"representative_count":2,"range_type":"exact","confidence":"high"}
+{"phrase":"a duo","normalized_label":"two","min_count":2,"max_count":2,"representative_count":2,"range_type":"exact","confidence":"high"}
+{"phrase":"a couple","normalized_label":"two","min_count":2,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a couple of","normalized_label":"two","min_count":2,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"both","normalized_label":"two","min_count":2,"max_count":2,"representative_count":2,"range_type":"exact","confidence":"high","note":"Exact only when the reference set contains two members."}
+{"phrase":"two individuals","normalized_label":"two","min_count":2,"max_count":2,"representative_count":2,"range_type":"exact","confidence":"high"}
+{"phrase":"two separate","normalized_label":"two","min_count":2,"max_count":2,"representative_count":2,"range_type":"exact","confidence":"high"}
+{"phrase":"very few","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"extremely few","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"remarkably few","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"surprisingly few","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"exceptionally few","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"precious few","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"just a few","normalized_label":"very_few","min_count":1,"max_count":4,"representative_count":3,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"only a few","normalized_label":"very_few","min_count":1,"max_count":4,"representative_count":3,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"no more than a few","normalized_label":"very_few","min_count":0,"max_count":4,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a tiny number of","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a minute number of","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a very small number of","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a sparse few","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"isolated","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"sporadic","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"frequency_proxy","confidence":"low"}
+{"phrase":"scant","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"scanty","normalized_label":"very_few","min_count":1,"max_count":3,"representative_count":2,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"few","normalized_label":"few","min_count":2,"max_count":4,"representative_count":3,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a few","normalized_label":"a_few","min_count":2,"max_count":5,"representative_count":3,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"one or two","normalized_label":"a_few","min_count":1,"max_count":2,"representative_count":2,"range_type":"bounded","confidence":"high"}
+{"phrase":"two or three","normalized_label":"a_few","min_count":2,"max_count":3,"representative_count":2,"range_type":"bounded","confidence":"high"}
+{"phrase":"a small number of","normalized_label":"few","min_count":2,"max_count":5,"representative_count":3,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a limited number of","normalized_label":"few","min_count":2,"max_count":5,"representative_count":3,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a modest number of","normalized_label":"some","min_count":3,"max_count":8,"representative_count":5,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a handful of","normalized_label":"several","min_count":3,"max_count":6,"representative_count":5,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a small handful of","normalized_label":"few","min_count":2,"max_count":4,"representative_count":3,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"some few","normalized_label":"few","min_count":2,"max_count":5,"representative_count":3,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a scattering of","normalized_label":"few","min_count":2,"max_count":6,"representative_count":4,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"a sprinkling of","normalized_label":"few","min_count":2,"max_count":6,"representative_count":4,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"a smattering of","normalized_label":"few","min_count":2,"max_count":6,"representative_count":4,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a small cluster of","normalized_label":"few","min_count":3,"max_count":7,"representative_count":5,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a small group of","normalized_label":"few","min_count":3,"max_count":7,"representative_count":5,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"several","normalized_label":"several","min_count":3,"max_count":7,"representative_count":5,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"half a dozen","normalized_label":"several","min_count":6,"max_count":6,"representative_count":6,"range_type":"exact","confidence":"high"}
+{"phrase":"a small collection of","normalized_label":"several","min_count":3,"max_count":7,"representative_count":5,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a small batch of","normalized_label":"several","min_count":3,"max_count":7,"representative_count":5,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a short series of","normalized_label":"several","min_count":3,"max_count":7,"representative_count":5,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"sundry","normalized_label":"several","min_count":3,"max_count":9,"representative_count":5,"range_type":"diversity_proxy","confidence":"low"}
+{"phrase":"assorted","normalized_label":"some","min_count":3,"max_count":12,"representative_count":6,"range_type":"diversity_proxy","confidence":"low"}
+{"phrase":"various","normalized_label":"some","min_count":3,"max_count":12,"representative_count":6,"range_type":"diversity_proxy","confidence":"low"}
+{"phrase":"some","normalized_label":"some","min_count":1,"max_count":9,"representative_count":4,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"some number of","normalized_label":"some","min_count":1,"max_count":9,"representative_count":4,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a number of","normalized_label":"some","min_count":2,"max_count":9,"representative_count":5,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a certain number of","normalized_label":"some","min_count":1,"max_count":12,"representative_count":5,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"an unspecified number of","normalized_label":"some","min_count":1,"max_count":20,"representative_count":6,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"an unknown number of","normalized_label":"some","min_count":1,"max_count":20,"representative_count":6,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"multiple","normalized_label":"multiple","min_count":2,"max_count":12,"representative_count":4,"range_type":"lower_bounded_fuzzy","confidence":"medium"}
+{"phrase":"a selection of","normalized_label":"some","min_count":2,"max_count":10,"representative_count":5,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a collection of","normalized_label":"some","min_count":2,"max_count":15,"representative_count":6,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a group of","normalized_label":"some","min_count":2,"max_count":15,"representative_count":6,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a set of","normalized_label":"some","min_count":2,"max_count":15,"representative_count":6,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a batch of","normalized_label":"some","min_count":2,"max_count":15,"representative_count":6,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"an array of","normalized_label":"some","min_count":3,"max_count":20,"representative_count":8,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a range of","normalized_label":"some","min_count":3,"max_count":20,"representative_count":8,"range_type":"diversity_proxy","confidence":"low"}
+{"phrase":"quite a few","normalized_label":"quite_a_few","min_count":5,"max_count":15,"representative_count":9,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"quite a number of","normalized_label":"quite_a_few","min_count":5,"max_count":15,"representative_count":9,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a fair few","normalized_label":"quite_a_few","min_count":5,"max_count":15,"representative_count":9,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a good few","normalized_label":"quite_a_few","min_count":5,"max_count":15,"representative_count":9,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a fair number of","normalized_label":"quite_a_few","min_count":5,"max_count":15,"representative_count":9,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a good number of","normalized_label":"quite_a_few","min_count":5,"max_count":15,"representative_count":9,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"not a few","normalized_label":"quite_a_few","min_count":5,"max_count":15,"representative_count":9,"range_type":"idiomatic","confidence":"medium"}
+{"phrase":"no small number of","normalized_label":"quite_a_few","min_count":5,"max_count":18,"representative_count":10,"range_type":"idiomatic","confidence":"medium"}
+{"phrase":"a healthy number of","normalized_label":"quite_a_few","min_count":6,"max_count":18,"representative_count":10,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a respectable number of","normalized_label":"quite_a_few","min_count":6,"max_count":18,"representative_count":10,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a decent number of","normalized_label":"quite_a_few","min_count":5,"max_count":15,"representative_count":9,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a moderate number of","normalized_label":"quite_a_few","min_count":5,"max_count":15,"representative_count":9,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"many","normalized_label":"many","min_count":8,"max_count":25,"representative_count":15,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"numerous","normalized_label":"many","min_count":8,"max_count":25,"representative_count":15,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a lot of","normalized_label":"a_lot","min_count":10,"max_count":35,"representative_count":20,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"lots of","normalized_label":"a_lot","min_count":10,"max_count":35,"representative_count":20,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"plenty of","normalized_label":"a_lot","min_count":10,"max_count":35,"representative_count":20,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"plenty","normalized_label":"a_lot","min_count":10,"max_count":35,"representative_count":20,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a large number of","normalized_label":"many","min_count":10,"max_count":35,"representative_count":20,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a considerable number of","normalized_label":"many","min_count":8,"max_count":25,"representative_count":15,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a substantial number of","normalized_label":"many","min_count":8,"max_count":30,"representative_count":17,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a significant number of","normalized_label":"many","min_count":8,"max_count":30,"representative_count":17,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a sizable number of","normalized_label":"many","min_count":8,"max_count":30,"representative_count":17,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a sizeable number of","normalized_label":"many","min_count":8,"max_count":30,"representative_count":17,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"an appreciable number of","normalized_label":"many","min_count":8,"max_count":30,"representative_count":17,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"an abundance of","normalized_label":"many","min_count":10,"max_count":40,"representative_count":22,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"abundant","normalized_label":"many","min_count":10,"max_count":40,"representative_count":22,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"ample","normalized_label":"many","min_count":10,"max_count":35,"representative_count":20,"range_type":"sufficiency_proxy","confidence":"low"}
+{"phrase":"profuse","normalized_label":"many","min_count":12,"max_count":45,"representative_count":25,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"plentiful","normalized_label":"many","min_count":10,"max_count":40,"representative_count":22,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"copious","normalized_label":"many","min_count":12,"max_count":45,"representative_count":25,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"widespread","normalized_label":"many","min_count":10,"max_count":50,"representative_count":25,"range_type":"spatial_proxy","confidence":"low"}
+{"phrase":"very many","normalized_label":"very_many","min_count":20,"max_count":60,"representative_count":35,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"so many","normalized_label":"very_many","min_count":20,"max_count":60,"representative_count":35,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"too many","normalized_label":"very_many","min_count":15,"max_count":60,"representative_count":30,"range_type":"capacity_relative","confidence":"low"}
+{"phrase":"a great many","normalized_label":"very_many","min_count":20,"max_count":60,"representative_count":35,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a great number of","normalized_label":"very_many","min_count":20,"max_count":60,"representative_count":35,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a whole lot of","normalized_label":"very_many","min_count":20,"max_count":60,"representative_count":35,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"an awful lot of","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a heck of a lot of","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"large numbers of","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"substantial numbers of","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"abundant numbers of","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"in abundance","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"in large quantities","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"in great numbers","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"in force","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"idiomatic","confidence":"low"}
+{"phrase":"thick","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"dense","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"densely packed","normalized_label":"very_many","min_count":25,"max_count":90,"representative_count":50,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"crowded","normalized_label":"very_many","min_count":20,"max_count":80,"representative_count":45,"range_type":"capacity_relative","confidence":"low"}
+{"phrase":"packed","normalized_label":"very_many","min_count":25,"max_count":90,"representative_count":50,"range_type":"capacity_relative","confidence":"low"}
+{"phrase":"teeming","normalized_label":"extremely_many","min_count":30,"max_count":100,"representative_count":60,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"swarming","normalized_label":"extremely_many","min_count":30,"max_count":100,"representative_count":60,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"bustling","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"activity_proxy","confidence":"low"}
+{"phrase":"extremely many","normalized_label":"extremely_many","min_count":40,"max_count":100,"representative_count":65,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"exceptionally many","normalized_label":"extremely_many","min_count":40,"max_count":100,"representative_count":65,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"extraordinarily many","normalized_label":"extremely_many","min_count":40,"max_count":100,"representative_count":65,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"tremendously many","normalized_label":"extremely_many","min_count":40,"max_count":100,"representative_count":65,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"immensely many","normalized_label":"extremely_many","min_count":40,"max_count":100,"representative_count":65,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"overwhelmingly many","normalized_label":"extremely_many","min_count":40,"max_count":100,"representative_count":65,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"an enormous number of","normalized_label":"extremely_many","min_count":40,"max_count":120,"representative_count":75,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a massive number of","normalized_label":"extremely_many","min_count":40,"max_count":120,"representative_count":75,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a huge number of","normalized_label":"extremely_many","min_count":40,"max_count":120,"representative_count":75,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a vast number of","normalized_label":"extremely_many","min_count":40,"max_count":150,"representative_count":85,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"vast numbers of","normalized_label":"extremely_many","min_count":50,"max_count":200,"representative_count":100,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"tremendous numbers of","normalized_label":"extremely_many","min_count":50,"max_count":200,"representative_count":100,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"immense numbers of","normalized_label":"extremely_many","min_count":50,"max_count":200,"representative_count":100,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"staggering numbers of","normalized_label":"extremely_many","min_count":50,"max_count":250,"representative_count":120,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"overwhelming numbers of","normalized_label":"extremely_many","min_count":50,"max_count":250,"representative_count":120,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"an extraordinary number of","normalized_label":"extremely_many","min_count":40,"max_count":150,"representative_count":85,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"an exceptional number of","normalized_label":"extremely_many","min_count":40,"max_count":150,"representative_count":85,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a prodigious number of","normalized_label":"extremely_many","min_count":50,"max_count":200,"representative_count":100,"range_type":"fuzzy","confidence":"medium"}
+{"phrase":"a multitude of","normalized_label":"extremely_many","min_count":40,"max_count":200,"representative_count":90,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"multitudes of","normalized_label":"extremely_many","min_count":50,"max_count":300,"representative_count":120,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a profusion of","normalized_label":"extremely_many","min_count":40,"max_count":180,"representative_count":90,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a plethora of","normalized_label":"extremely_many","min_count":30,"max_count":150,"representative_count":75,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a wealth of","normalized_label":"extremely_many","min_count":30,"max_count":150,"representative_count":75,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a sea of","normalized_label":"extremely_many","min_count":50,"max_count":300,"representative_count":130,"range_type":"metaphorical","confidence":"low"}
+{"phrase":"a flood of","normalized_label":"extremely_many","min_count":50,"max_count":300,"representative_count":130,"range_type":"metaphorical","confidence":"low"}
+{"phrase":"a deluge of","normalized_label":"extremely_many","min_count":60,"max_count":400,"representative_count":160,"range_type":"metaphorical","confidence":"low"}
+{"phrase":"an army of","normalized_label":"extremely_many","min_count":40,"max_count":250,"representative_count":110,"range_type":"collective_or_metaphorical","confidence":"low"}
+{"phrase":"a horde of","normalized_label":"extremely_many","min_count":40,"max_count":250,"representative_count":110,"range_type":"collective_or_metaphorical","confidence":"low"}
+{"phrase":"a host of","normalized_label":"extremely_many","min_count":30,"max_count":180,"representative_count":90,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"hosts of","normalized_label":"extremely_many","min_count":40,"max_count":250,"representative_count":110,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"a legion of","normalized_label":"extremely_many","min_count":50,"max_count":300,"representative_count":130,"range_type":"collective_or_metaphorical","confidence":"low"}
+{"phrase":"legions of","normalized_label":"extremely_many","min_count":60,"max_count":400,"representative_count":160,"range_type":"collective_or_metaphorical","confidence":"low"}
+{"phrase":"masses of","normalized_label":"extremely_many","min_count":40,"max_count":250,"representative_count":110,"range_type":"fuzzy","confidence":"low"}
+{"phrase":"heaps of","normalized_label":"extremely_many","min_count":30,"max_count":180,"representative_count":90,"range_type":"informal","confidence":"low"}
+{"phrase":"piles of","normalized_label":"extremely_many","min_count":30,"max_count":180,"representative_count":90,"range_type":"informal","confidence":"low"}
+{"phrase":"tons of","normalized_label":"extremely_many","min_count":40,"max_count":250,"representative_count":110,"range_type":"informal","confidence":"low"}
+{"phrase":"loads of","normalized_label":"extremely_many","min_count":30,"max_count":180,"representative_count":90,"range_type":"informal","confidence":"low"}
+{"phrase":"oodles of","normalized_label":"extremely_many","min_count":40,"max_count":250,"representative_count":110,"range_type":"informal","confidence":"low"}
+{"phrase":"gobs of","normalized_label":"extremely_many","min_count":40,"max_count":250,"representative_count":110,"range_type":"informal","confidence":"low"}
+{"phrase":"scads of","normalized_label":"extremely_many","min_count":40,"max_count":250,"representative_count":110,"range_type":"informal","confidence":"low"}
+{"phrase":"lashings of","normalized_label":"extremely_many","min_count":30,"max_count":180,"representative_count":90,"range_type":"informal","confidence":"low"}
+{"phrase":"dozens of","normalized_label":"dozens","min_count":24,"max_count":99,"representative_count":48,"range_type":"magnitude","confidence":"medium"}
+{"phrase":"tens of","normalized_label":"dozens","min_count":20,"max_count":99,"representative_count":50,"range_type":"magnitude","confidence":"high"}
+{"phrase":"scores of","normalized_label":"scores","min_count":40,"max_count":199,"representative_count":80,"range_type":"magnitude","confidence":"medium"}
+{"phrase":"a dozen","normalized_label":"dozen","min_count":12,"max_count":12,"representative_count":12,"range_type":"exact","confidence":"high"}
+{"phrase":"a baker's dozen","normalized_label":"dozen","min_count":13,"max_count":13,"representative_count":13,"range_type":"exact","confidence":"high"}
+{"phrase":"a score","normalized_label":"score","min_count":20,"max_count":20,"representative_count":20,"range_type":"exact","confidence":"high"}
+{"phrase":"hundreds of","normalized_label":"hundreds","min_count":200,"max_count":999,"representative_count":500,"range_type":"magnitude","confidence":"high"}
+{"phrase":"thousands of","normalized_label":"thousands","min_count":2000,"max_count":9999,"representative_count":5000,"range_type":"magnitude","confidence":"high"}
+{"phrase":"tens of thousands of","normalized_label":"tens_of_thousands","min_count":20000,"max_count":99999,"representative_count":50000,"range_type":"magnitude","confidence":"high"}
+{"phrase":"hundreds of thousands of","normalized_label":"hundreds_of_thousands","min_count":200000,"max_count":999999,"representative_count":500000,"range_type":"magnitude","confidence":"high"}
+{"phrase":"millions of","normalized_label":"millions","min_count":2000000,"max_count":999999999,"representative_count":5000000,"range_type":"magnitude","confidence":"high"}
+{"phrase":"countless","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"innumerable","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"numberless","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"uncountable","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"incalculable","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"immeasurable","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"untold","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"myriad","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"myriad numbers of","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"multitudinous","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"innumerably many","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"without number","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"beyond counting","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"too many to count","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"more than can be counted","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"infinite","normalized_label":"infinite","min_count":100,"max_count":null,"representative_count":1000,"range_type":"open_ended_or_literal_infinity","confidence":"low"}
+{"phrase":"endless","normalized_label":"countless","min_count":100,"max_count":null,"representative_count":200,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"limitless","normalized_label":"countless","min_count":100,"max_count":null,"representative_count":200,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"boundless","normalized_label":"countless","min_count":100,"max_count":null,"representative_count":200,"range_type":"open_ended_hyperbole","confidence":"low"}
+{"phrase":"umpteen","normalized_label":"hyperbolic_many","min_count":50,"max_count":null,"representative_count":100,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"umpty","normalized_label":"hyperbolic_many","min_count":50,"max_count":null,"representative_count":100,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"umpteen million","normalized_label":"millions","min_count":1000000,"max_count":null,"representative_count":5000000,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"zillions of","normalized_label":"hyperbolic_many","min_count":100,"max_count":null,"representative_count":500,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"gazillions of","normalized_label":"hyperbolic_many","min_count":100,"max_count":null,"representative_count":500,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"bazillions of","normalized_label":"hyperbolic_many","min_count":100,"max_count":null,"representative_count":500,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"squillions of","normalized_label":"hyperbolic_many","min_count":100,"max_count":null,"representative_count":500,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"jillions of","normalized_label":"hyperbolic_many","min_count":100,"max_count":null,"representative_count":500,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"kajillions of","normalized_label":"hyperbolic_many","min_count":100,"max_count":null,"representative_count":500,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"bajillions of","normalized_label":"hyperbolic_many","min_count":100,"max_count":null,"representative_count":500,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"truckloads of","normalized_label":"hyperbolic_many","min_count":50,"max_count":null,"representative_count":120,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"boatloads of","normalized_label":"hyperbolic_many","min_count":50,"max_count":null,"representative_count":120,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"shedloads of","normalized_label":"hyperbolic_many","min_count":50,"max_count":null,"representative_count":120,"range_type":"informal_hyperbole","confidence":"low"}
+{"phrase":"stacks of","normalized_label":"hyperbolic_many","min_count":30,"max_count":200,"representative_count":90,"range_type":"informal","confidence":"low"}
+{"phrase":"sparse","normalized_label":"few","min_count":1,"max_count":4,"representative_count":2,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"thinly scattered","normalized_label":"few","min_count":1,"max_count":5,"representative_count":3,"range_type":"density_proxy","confidence":"low"}
+{"phrase":"a meaningful number of","normalized_label":"quite_a_few","min_count":5,"max_count":18,"representative_count":10,"range_type":"context_relative","confidence":"low"}
+{"phrase":"a large amount of","normalized_label":"many","min_count":10,"max_count":40,"representative_count":22,"range_type":"mass_noun_proxy","confidence":"low"}
+{"phrase":"a considerable quantity of","normalized_label":"very_many","min_count":20,"max_count":70,"representative_count":40,"range_type":"mass_noun_proxy","confidence":"low"}
+{"phrase":"innumerous","normalized_label":"countless","min_count":80,"max_count":null,"representative_count":150,"range_type":"rare_open_ended_hyperbole","confidence":"low"}
+{"phrase":"a minority of","normalized_label":"minority","min_count":1,"max_count":49,"representative_count":30,"range_type":"reference_relative","confidence":"medium","min_fraction":0.01,"max_fraction":0.49,"reference_count":100}
+{"phrase":"a small minority of","normalized_label":"small_minority","min_count":1,"max_count":20,"representative_count":10,"range_type":"reference_relative","confidence":"medium","min_fraction":0.01,"max_fraction":0.20,"reference_count":100}
+{"phrase":"about a quarter of","normalized_label":"quarter","min_count":20,"max_count":30,"representative_count":25,"range_type":"reference_relative","confidence":"high","min_fraction":0.20,"max_fraction":0.30,"reference_count":100}
+{"phrase":"approximately a quarter of","normalized_label":"quarter","min_count":20,"max_count":30,"representative_count":25,"range_type":"reference_relative","confidence":"high","min_fraction":0.20,"max_fraction":0.30,"reference_count":100}
+{"phrase":"a third of","normalized_label":"third","min_count":28,"max_count":38,"representative_count":33,"range_type":"reference_relative","confidence":"high","min_fraction":0.28,"max_fraction":0.38,"reference_count":100}
+{"phrase":"nearly half of","normalized_label":"nearly_half","min_count":40,"max_count":49,"representative_count":47,"range_type":"reference_relative","confidence":"high","min_fraction":0.40,"max_fraction":0.49,"reference_count":100}
+{"phrase":"half of","normalized_label":"half","min_count":50,"max_count":50,"representative_count":50,"range_type":"reference_relative","confidence":"high","min_fraction":0.50,"max_fraction":0.50,"reference_count":100}
+{"phrase":"roughly half of","normalized_label":"half","min_count":45,"max_count":55,"representative_count":50,"range_type":"reference_relative","confidence":"high","min_fraction":0.45,"max_fraction":0.55,"reference_count":100}
+{"phrase":"about half of","normalized_label":"half","min_count":45,"max_count":55,"representative_count":50,"range_type":"reference_relative","confidence":"high","min_fraction":0.45,"max_fraction":0.55,"reference_count":100}
+{"phrase":"more than half of","normalized_label":"majority","min_count":51,"max_count":100,"representative_count":65,"range_type":"reference_relative","confidence":"high","min_fraction":0.51,"max_fraction":1.00,"reference_count":100}
+{"phrase":"a majority of","normalized_label":"majority","min_count":51,"max_count":100,"representative_count":65,"range_type":"reference_relative","confidence":"high","min_fraction":0.51,"max_fraction":1.00,"reference_count":100}
+{"phrase":"a slim majority of","normalized_label":"slim_majority","min_count":51,"max_count":55,"representative_count":53,"range_type":"reference_relative","confidence":"medium","min_fraction":0.51,"max_fraction":0.55,"reference_count":100}
+{"phrase":"a narrow majority of","normalized_label":"slim_majority","min_count":51,"max_count":55,"representative_count":53,"range_type":"reference_relative","confidence":"medium","min_fraction":0.51,"max_fraction":0.55,"reference_count":100}
+{"phrase":"a clear majority of","normalized_label":"clear_majority","min_count":60,"max_count":75,"representative_count":67,"range_type":"reference_relative","confidence":"medium","min_fraction":0.60,"max_fraction":0.75,"reference_count":100}
+{"phrase":"most","normalized_label":"most","min_count":70,"max_count":99,"representative_count":85,"range_type":"reference_relative","confidence":"medium","min_fraction":0.70,"max_fraction":0.99,"reference_count":100}
+{"phrase":"most of","normalized_label":"most","min_count":70,"max_count":99,"representative_count":85,"range_type":"reference_relative","confidence":"medium","min_fraction":0.70,"max_fraction":0.99,"reference_count":100}
+{"phrase":"the majority of","normalized_label":"majority","min_count":51,"max_count":100,"representative_count":65,"range_type":"reference_relative","confidence":"high","min_fraction":0.51,"max_fraction":1.00,"reference_count":100}
+{"phrase":"the vast majority of","normalized_label":"vast_majority","min_count":85,"max_count":99,"representative_count":92,"range_type":"reference_relative","confidence":"medium","min_fraction":0.85,"max_fraction":0.99,"reference_count":100}
+{"phrase":"nearly all","normalized_label":"nearly_all","min_count":90,"max_count":99,"representative_count":95,"range_type":"reference_relative","confidence":"medium","min_fraction":0.90,"max_fraction":0.99,"reference_count":100}
+{"phrase":"nearly all of","normalized_label":"nearly_all","min_count":90,"max_count":99,"representative_count":95,"range_type":"reference_relative","confidence":"medium","min_fraction":0.90,"max_fraction":0.99,"reference_count":100}
+{"phrase":"almost all","normalized_label":"almost_all","min_count":95,"max_count":99,"representative_count":97,"range_type":"reference_relative","confidence":"medium","min_fraction":0.95,"max_fraction":0.99,"reference_count":100}
+{"phrase":"almost all of","normalized_label":"almost_all","min_count":95,"max_count":99,"representative_count":97,"range_type":"reference_relative","confidence":"medium","min_fraction":0.95,"max_fraction":0.99,"reference_count":100}
+{"phrase":"all but one","normalized_label":"all_but_one","min_count":99,"max_count":99,"representative_count":99,"range_type":"reference_relative","confidence":"high","min_fraction":0.99,"max_fraction":0.99,"reference_count":100,"note":"For a reference set of size N, the exact count is N-1."}
+{"phrase":"all","normalized_label":"all","min_count":100,"max_count":100,"representative_count":100,"range_type":"reference_relative","confidence":"high","min_fraction":1.00,"max_fraction":1.00,"reference_count":100}
+{"phrase":"all of","normalized_label":"all","min_count":100,"max_count":100,"representative_count":100,"range_type":"reference_relative","confidence":"high","min_fraction":1.00,"max_fraction":1.00,"reference_count":100}
+{"phrase":"every","normalized_label":"all","min_count":100,"max_count":100,"representative_count":100,"range_type":"reference_relative","confidence":"high","min_fraction":1.00,"max_fraction":1.00,"reference_count":100}
+{"phrase":"every single","normalized_label":"all","min_count":100,"max_count":100,"representative_count":100,"range_type":"reference_relative","confidence":"high","min_fraction":1.00,"max_fraction":1.00,"reference_count":100}
+{"phrase":"without exception","normalized_label":"all","min_count":100,"max_count":100,"representative_count":100,"range_type":"reference_relative","confidence":"high","min_fraction":1.00,"max_fraction":1.00,"reference_count":100}

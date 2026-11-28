@@ -1,0 +1,67 @@
+{
+  "paths": {
+    "samples": "data/runtime/camera_samples.sqlite3",
+    "locations": "data/runtime/camera_locations.sqlite3",
+    "admins": "data/runtime/rse_admin.sqlite3",
+    "admin_key": "config/rse_admin.key",
+    "quantities": "data/reference/english_quantity_ranges.jsonl",
+    "relations": "data/reference/yoloe26_object_relations.jsonl",
+    "yolo_classes": "data/reference/yoloe26_classes_no_weather.json",
+    "temporal_model": "models/temporal",
+    "yolo_model": "models/yolo/yoloe-26x-seg-pf.pt",
+    "scene_cache": "data/cache/yoloe26_label_embeddings.npz",
+    "onemap_token": "config/AT.txt",
+    "log": "logs/rse_debug.log",
+    "client": "web/client.html",
+    "onemap_credentials": "config/onemap_credentials.txt"
+  },
+  "capture": {
+    "interval": 1.0,
+    "retention": 60,
+    "lta_limit": 10,
+    "queue_size": 32,
+    "device": null,
+    "conf": 0.01,
+    "imgsz": 1280,
+    "weather_threshold": 0.8,
+    "weather_device": null,
+    "source_refresh_seconds": 15.0
+  },
+  "search": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "semantic_mapping": true,
+    "force_temporal_cpu": false,
+    "scene_k": 8,
+    "scene_seed": 42,
+    "scene_temperature": 0.12,
+    "scene_deterministic": true,
+    "scene_fallback": true,
+    "thresholds": {
+      "object_match": 0.62,
+      "qwen_image_match": 0.62,
+      "qwen_image_match_negative": 0.78,
+      "quantity_modifier_match": 0.84,
+      "object_expansion": 0.62,
+      "concept_match": 0.48,
+      "zero_concept_match": 0.62,
+      "zero_object_expansion": 0.78,
+      "scene_container_match": 0.55,
+      "scene_rule_lexical_match": 0.78,
+      "scene_rule_semantic_match": 0.62,
+      "any_match": 0.7,
+      "scene_candidate_cosine": 0.16,
+      "scene_evidence_cosine": 0.55,
+      "scene_evidence_margin": 0.2,
+      "satisfied_score": 0.995
+    },
+    "qwen_on_unhandled_requirements": true
+  },
+  "web": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "max_images_per_source": 60,
+    "max_query_characters": 500,
+    "geocode_debug": true,
+    "onemap_ca_bundle": null
+  }
+}

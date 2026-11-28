@@ -1,0 +1,46 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+coverage_html/
+*.egg-info/
+build/
+dist/
+
+# Operating system metadata
+.DS_Store
+._*
+__MACOSX/
+
+# Private configuration
+.env
+.env.*
+*.key
+*.pem
+config/AT.txt*
+config/onemap_credentials.txt
+config/huggingface.token
+config/*cookies*.txt
+config/ultralytics/
+config/xdg/
+
+# Generated state and local model assets
+/data/runtime/
+/data/cache/
+/data/training/
+/models/
+/logs/
+*.sqlite*
+*.db
+*.db-*
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.log
+node_modules/

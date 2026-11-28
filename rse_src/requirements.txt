@@ -1,0 +1,30 @@
+cryptography
+numpy
+requests
+Pillow
+opencv-python
+yt-dlp
+ultralytics
+torch
+transformers
+sentence-transformers
+rapidfuzz
+certifi
+accelerate
+
+# HTTP API and ASGI server
+fastapi>=0.115,<1.0
+uvicorn>=0.30,<1.0
+pydantic>=2.9,<3.0
+
+# Validated settings, database migrations, HTTP pooling and bounded caches
+pydantic-settings>=2.6,<3
+SQLAlchemy>=2.0,<3
+alembic>=1.13,<2
+filelock>=3.13,<4
+httpx[socks]>=0.27,<1
+cachetools>=5.3,<8
+
+# Qwen constrained generation and shared output validation
+lm-format-enforcer>=0.10,<0.12
+jsonschema>=4,<5
