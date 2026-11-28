@@ -18,7 +18,7 @@ Clone your repository, then enter the source folder. Replace the placeholders wi
 
 ```bash
 git clone https://github.com/ThunGg/RealitySearchEngine
-cd https://github.com/ThunGg/RealitySearchEngine/rse_src
+cd RealitySearchEngine/rse_src
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
