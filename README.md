@@ -2,9 +2,7 @@
 
 ## Demo Video (Youtube link)
 
-[Watch the RSE demo on YouTube](https://youtu.be/tTG-mj7iS7k)
-
-For lab 5, all others materials (deliverables) stay the same as that we submitted in previous labs submissions. Please check the other folders on this Github repo to find them, most of them are in `lab3` folder and `lab4` folder.
+[Watch the RSE demo on YouTube](https://youtu.be/UAE9KGqPuXo)
 
 ## General Info
 
@@ -19,8 +17,8 @@ Python 3.10 or later is required. Use a virtual environment. Run the commands be
 Clone your repository, then enter the source folder. Replace the placeholders with your repository URL and directory name:
 
 ```bash
-git clone https://github.com/softwarelab3/2006-SCS2-Q1
-cd https://github.com/softwarelab3/2006-SCS2-Q1/rse_src
+git clone https://github.com/ThunGg/RealitySearchEngine
+cd https://github.com/ThunGg/RealitySearchEngine/rse_src
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
